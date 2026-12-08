@@ -31,27 +31,27 @@
 		<dc:title id="title">The Country of the Pointed Firs</dc:title>
 		<meta property="file-as" refines="#title">Country of the Pointed Firs, The</meta>
 		<dc:subject id="subject-1">Maine--Fiction</dc:subject>
-		<dc:subject id="subject-2">Psychological fiction</dc:subject>
-		<dc:subject id="subject-3">Pastoral fiction</dc:subject>
-		<dc:subject id="subject-4">Women authors--Fiction</dc:subject>
-		<dc:subject id="subject-5">Authorship--Fiction</dc:subject>
-		<dc:subject id="subject-6">Country life--Fiction</dc:subject>
-		<dc:subject id="subject-7">Seaside resorts--Fiction</dc:subject>
-		<dc:subject id="subject-8">Summer resorts--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh2008107224</meta>
+		<dc:subject id="subject-2">Psychological fiction</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh85108438</meta>
+		<dc:subject id="subject-3">Pastoral fiction</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">sh85098569</meta>
+		<dc:subject id="subject-4">Women authors--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-4">LCSH</meta>
 		<meta property="term" refines="#subject-4">sh2008113438</meta>
+		<dc:subject id="subject-5">Authorship--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-5">LCSH</meta>
 		<meta property="term" refines="#subject-5">sh2008117632</meta>
+		<dc:subject id="subject-6">Country life--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-6">LCSH</meta>
 		<meta property="term" refines="#subject-6">sh2008100162</meta>
+		<dc:subject id="subject-7">Seaside resorts--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-7">LCSH</meta>
 		<meta property="term" refines="#subject-7">sh2008111213</meta>
+		<dc:subject id="subject-8">Summer resorts--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-8">LCSH</meta>
 		<meta property="term" refines="#subject-8">sh2008111402</meta>
 		<meta property="schema:genre">Fiction</meta>
